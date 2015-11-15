@@ -1,0 +1,9 @@
+En nuestra placa tenemos un componente activo y varios pasivos.
+- Bichito de 8 patas: es el susodicho LMC555CN. Este nos produce una onda cuadrada cuya parte alta son 1.5V (voltaje de alimentación) y la parte baja es 0V (masa).
+- R1: resistencia de 330K, regula la frecuencia más alta que puede reproducir nuestro Drawdio en “cortocircuito”. Conseguimos limitar las frecuencias altas a 3kHz (usando la ecuación). Un sonido demasiado agudo podría ser molesto (más aún)
+- R2: resistencia 10K, regula la curva de frecuencia vs. resistencia del dibujo.
+- R3 y R4, valor de 1K: controlan el consumo de los transistores. Evitan sobrecalentamiento y consumo excesivo. Habría que recalcular su valor para trabajar con pilas de diferente valor que 1.5V.
+- C1: Condensador de 470uF. Condensador de desacople, consigue mantener estable el voltaje de nuestra fuente de alimentación. Nuestro aparato consume mucha electricidad en los flancos de la onda cuadrada. La pila no responde bien a rápidas descargas de energía. La pila alimenta de forma continua al condensador, que funciona como almacenamiento momentáneo mientras se produce el consumo alto del flanco. Sin este condensador, es posible que el chip se apagase en los flancos.
+- C2: Condensador de 680pF. Este es el condensador que se carga y descarga a la frecuencia del sonido. Un valor más grande producirá siempre sonidos más graves, y viceversa.
+- C3: Condensador de 100nF. Controla parte de la forma de onda, pero no afecta mucho.
+- C4: Condensador de 470uF. Aísla la corriente continua de nuestro altavoz, lo cual lo protege. Un valor más pequeño que el ofrecido reducirá la potencia consumida y cambiará el timbre del sonido. Un valor más grande lo hará sonar más parecido a una onda cuadrada pero consumirá bastante más energía sin sonar mucho más alto, ya que un altavoz tan pequeño sólo hace ruido en los flancos. Con el valor actual la forma de onda es aproximadamente una onda de sierra.

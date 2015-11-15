@@ -1,7 +1,7 @@
 Utiliza el famoso circuito integrado 555, en su versión de bajo voltaje con tecnología CMOS. El modelo en particular es TLC555CP, fabricado por Texas Instruments. Esta versión de bajo voltaje nos permita hacerlo funcionar desde 1V, entonces con una pila convencional AAA (1.5V) nos funcionará perfectamente.
 El circuito integrado 555 es un temporizador que se utiliza en una variedad de aplicaciones y se aplica en la generación de pulsos y de oscilaciones. El 555 puede ser utilizado para proporcionar retardos de tiempo, como un oscilador, y como un circuito integrado flip-flop, según cómo se diseñe el circuito alrededor de él.
 Utilizaremos su modo de funcionamiento astable. Y en la práctica esto nos proporcionará una onda cuadrada a la salida, cuya frecuencia viene dada por:
-*Ecuación*
+*Ecuación*  
 Donde C es 680x10^-12, R1 es 10x10^3 y R2 es la resistencia del circuito que dibujemos más 300x10^3. Y esto nos dará rangos de frecuencia audibles con los materiales antes mencionados.
 La amplitud de la onda es fija, por lo que no podremos ajustar el volumen.
 En realidad, lo que estará ocurriendo es que cargamos y descargamos un condensador. Cada ciclo de la onda es una carga y descarga de este condensador, que es el que se llama C3 en nuestra placa, y su valor es 680pF. La velocidad a la que esto ocurre está regulada por dos componentes electrónicos: el condensador en sí y una resistencia que regula la corriente a través de él. Para hacer la frecuencia variable podemos dejar un parámetro fijo y mover el otro. Podríamos hacer el condensador variable (algo parecido a lo que hace el Theremin), o podemos hacer la resistencia variable, que es más sencillo, como es el caso del Drawdio.
